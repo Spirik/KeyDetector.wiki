@@ -1,11 +1,12 @@
+Additional documentation for an [example](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-01_Analog/Example-01_Analog.ino) supplied with the KeyDetector library that demonstrates use of a library to get analog signal readings.
+
 * [About](#about)
 * [Parts List](#parts-list)
 * [Schematic](#schematic)
 * [Breadboard](#breadboard)
+* [Sketch](#sketch)
 
 ## About
-
-This is a walkthrough of an [example](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-01_Analog/Example-01_Analog.ino) supplied with the KeyDetector library that demonstrates use of a library to get analog signal readings.
 
 In this example we will create sort of absolute [rotary encoder](https://en.wikipedia.org/wiki/Rotary_encoder) using potentiometer and KeyDetector library. Rotation of the knob results in printing its current position and direction of rotation. The whole range of rotation is divided into several segments with the middle points at 25%, 50%, 75% and 100% of the range. Hence the segments: `[12.5% .. 37.5%]`, `[37.5% .. 62.5%]`, `[62.5% .. 87.5%]`, `[87.5% .. 100%]`. Once the bounds of segments are crossed the output is printed.
 
@@ -28,8 +29,12 @@ Schematic for this example is very simple. Resistor R2 and capacitor C1 form opt
 
 ## Breadboard
 
+Connect two side legs of potentiometer: one to 5V and other to ground.
+
+Connect middle leg of potentiometer through 10kOhm resistor to analog input `A0`. Connect capacitor in parallel with the load (in this case in parallel with `A0` input of Arduino): connect anode of capacitor to `A0` pin and cathode to ground (if you're using ceramic capacitor you don't have to worry about polarity). Resistor and capacitor forms low-pass RC-filter. If you'll choose not to implement one, connect middle leg of potentiometer directly to the `A0` pin.
+
 ![](https://github.com/Spirik/KeyDetector/wiki/images/ex_KeyDetector_01_pot_RC_bb.png)
 
 ## Sketch
 
-Commented sketch is supplied with the library and can be found at "examples/Example-01_Analog/[Example-01_Analog.ino](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-01_Analog/Example-01_Analog.ino)".
+Documented sketch is supplied with the library and can be found at "examples/Example-01_Analog/[Example-01_Analog.ino](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-01_Analog/Example-01_Analog.ino)".
