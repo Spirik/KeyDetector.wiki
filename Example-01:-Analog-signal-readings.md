@@ -24,11 +24,11 @@ We will use KeyDetector to listen for the signal to fall into one of these range
 
 Schematic for this example is very simple. Resistor R2 and capacitor C1 form optional low-pass [RC-filter](https://en.wikipedia.org/wiki/Low-pass_filter#RC_filter). It helps to smoothen any transient processes or ripple that may occur during pot rotation. You may opt not to implement one (or implement version with another R, C values - I just used ones that happened to be in possession at the time).
 
-![](https://github.com/Spirik/KeyDetector/wiki/images/ex_keydetector_01_pot_rc_schem_edited_480.png)
+![](https://github.com/Spirik/KeyDetector/wiki/images/ex_KeyDetector_01_pot_RC_schem_edited_1000.png)
 
 ## Breadboard
 
-![](https://github.com/Spirik/KeyDetector/wiki/images/ex_KeyDetector_01_pot_RC_bb_edited_700.png)
+![](https://github.com/Spirik/KeyDetector/wiki/images/ex_KeyDetector_01_pot_RC_bb.png)
 
 ## Sketch
 
