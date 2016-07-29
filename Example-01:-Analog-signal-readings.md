@@ -5,6 +5,7 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 * [Schematic](#schematic)
 * [Breadboard](#breadboard)
 * [Sketch](#sketch)
+* [Run](#run)
 
 ## About
 
@@ -38,3 +39,7 @@ Connect middle leg of potentiometer through 10kOhm resistor to analog input `A0`
 ## Sketch
 
 Documented sketch is supplied with the library and can be found at "examples/Example-01_Analog/[Example-01_Analog.ino](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-01_Analog/Example-01_Analog.ino)".
+
+## Run
+
+After compiling and uploading sketch to Arduino open Serial Monitor and start rotating the knob of potentiometer. Current position of the knob and direction of rotation will be printed every time the signal of potentiometer will cross the bound of each segment of the range.
