@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 20.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns:svg="http://www.w3.org/2000/svg"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="535.8px" height="580.9px"
+	 viewBox="0 0 535.8 580.9" style="enable-background:new 0 0 535.8 580.9;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#000000;stroke-width:0.432;stroke-linecap:round;}
+	.st1{fill:none;stroke:#787878;stroke-width:0.7;stroke-linecap:round;}
+	.st2{fill:#8C8C8C;}
+	.st3{font-family:'ArialMT';}
+	.st4{font-size:7.4565px;}
+	.st5{fill:none;stroke:#000000;stroke-width:0.7;stroke-linecap:round;}
+	.st6{fill:#787878;}
+	.st7{font-size:5.9652px;}
+	.st8{fill:#FFFFFF;stroke:#000000;stroke-width:0.9;stroke-linecap:round;}
+	.st9{font-size:10.4391px;}
+	.st10{fill:none;}
+	.st11{font-size:12.6761px;}
+	.st12{fill:none;stroke:#404040;stroke-width:0.7;stroke-linecap:round;}
+	.st13{font-size:14.913px;}
+</style>
+<g>
+	<g transform="translate(44.6002,96.6962)">
+		<g transform="matrix(-1,0,0,-1,0,0)">
+			<g id="schematic">
+				<line class="st0" x1="-62.8" y1="-182.5" x2="-59.6" y2="-191.1"/>
+				<line class="st0" x1="-59.6" y1="-191.1" x2="-54.2" y2="-174"/>
+				<line class="st0" x1="-54.2" y1="-174" x2="-48.8" y2="-191.1"/>
+				<line class="st0" x1="-48.8" y1="-191.1" x2="-43.4" y2="-174"/>
+				<line class="st0" x1="-43.4" y1="-174" x2="-38.1" y2="-191.1"/>
+				<line class="st0" x1="-38.1" y1="-191.1" x2="-32.7" y2="-174"/>
+				<line class="st0" x1="-32.7" y1="-174" x2="-27.3" y2="-191.1"/>
+				<line class="st0" x1="-27.3" y1="-191.1" x2="-22" y2="-174"/>
+				<line class="st0" x1="-22" y1="-174" x2="-19.8" y2="-182.5"/>
+				<line id="connector1pin" class="st1" x1="1.7" y1="-182.5" x2="-19.8" y2="-182.5"/>
+				<g id="connector1terminal">
+				</g>
+				<text transform="matrix(1 0 0 1 -11.1609 -185.6715)" class="st2 st3 st4">2</text>
+				<line id="connector0pin" class="st1" x1="-84.2" y1="-182.5" x2="-62.8" y2="-182.5"/>
+				<g id="connector0terminal">
+				</g>
+				<text transform="matrix(1 0 0 1 -75.5847 -185.6715)" class="st2 st3 st4">1</text>
+			</g>
+		</g>
+	</g>
+</g>
+<g>
+	<g transform="translate(58.6501,0)">
+		<g transform="matrix(0,1,-1,0,0,0)">
+			<g id="schematic_1_">
+				<polyline class="st5" points="12.4,-60.8 64.5,-31.2 64.5,-0.6 				"/>
+				<polygon points="12.7,-55 0,-67.8 17.4,-63 				"/>
+				<polyline class="st5" points="43,-5.8 43,-10.1 34.4,-16.5 53.8,-27.3 34.4,-38 53.8,-48.7 34.4,-59.5 53.8,-70.2 34.4,-80.9 
+					43,-87.4 43,-91.7 				"/>
+				<g id="connector1terminal_1_">
+				</g>
+				<line id="connector1pin_1_" class="st1" x1="64.6" y1="14.7" x2="64.6" y2="-5.8"/>
+				<line id="connector0pin_1_" class="st1" x1="43" y1="14.7" x2="43" y2="-5.8"/>
+				<g id="connector0terminal_1_">
+				</g>
+				<g transform="matrix(1, 0, 0, 1, 11.521, 40.0005)">
+					<text transform="matrix(1 0 0 1 22.9053 -33.842)" class="st6 st3 st7">1</text>
+				</g>
+				<g transform="matrix(1, 0, 0, 1, 19.1245, 40.0005)">
+					<text transform="matrix(1 0 0 1 37.9815 -33.842)" class="st6 st3 st7">3</text>
+				</g>
+				<line id="connector2pin" class="st1" x1="43" y1="-112.1" x2="43" y2="-90.6"/>
+				<g id="connector2terminal">
+				</g>
+				<g transform="matrix(1, 0, 0, 1, 11.521, 4.9751)">
+					<text transform="matrix(1 0 0 1 22.9053 -103.2834)" class="st6 st3 st7">2</text>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+<g>
+	<g transform="translate(52.8899,107.65)">
+		<g transform="matrix(1,0,0,1,0,0)">
+			<g id="schematic_2_">
+				<line class="st0" x1="118.9" y1="236" x2="118.9" y2="240.3"/>
+				<line class="st0" x1="118.9" y1="257.5" x2="118.9" y2="253.2"/>
+				<rect x="101.7" y="248.9" width="34.4" height="4.3"/>
+				<rect x="101.7" y="240.3" width="34.4" height="4.3"/>
+				<line id="connector1pin_2_" class="st1" x1="118.9" y1="214.5" x2="118.9" y2="236"/>
+				<g id="connector1terminal_2_">
+				</g>
+				<g transform="matrix(1, 0, 0, 1, 4.70999, 3.94999)">
+					<g>
+						<g transform="rotate(270)">
+							<g>
+								<text transform="matrix(1 0 0 1 -223.3966 111.0655)" class="st2 st3 st4">1</text>
+							</g>
+						</g>
+					</g>
+				</g>
+				<line id="connector0pin_2_" class="st1" x1="118.9" y1="279" x2="118.9" y2="257.5"/>
+				<g id="connector0terminal_2_">
+				</g>
+				<g transform="matrix(1, 0, 0, 1, 4.70999, 18.35)">
+					<g>
+						<g transform="rotate(270)">
+							<g>
+								<text transform="matrix(1 0 0 1 -251.9478 111.0655)" class="st2 st3 st4">2</text>
+							</g>
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+<g>
+	<g transform="translate(73.0501,28.8001)">
+		<g id="schematic_3_">
+			<rect x="186" y="101.5" class="st8" width="233.5" height="405.3"/>
+			<line id="connector61pin" class="st1" x1="419.8" y1="143.1" x2="462.8" y2="143.1"/>
+			<text transform="matrix(1 0 0 1 384.9024 145.1496)" class="st2 st3 st9">D0/RX</text>
+			<g id="connector61terminal">
+			</g>
+			<line id="connector62pin" class="st1" x1="419.8" y1="164.5" x2="462.8" y2="164.5"/>
+			<text transform="matrix(1 0 0 1 386.0645 166.6243)" class="st2 st3 st9">D1/TX</text>
+			<g id="connector62terminal">
+			</g>
+			<line id="connector63pin" class="st1" x1="419.8" y1="186" x2="462.8" y2="186"/>
+			<text transform="matrix(1 0 0 1 402.3028 188.0989)" class="st2 st3 st9">D2</text>
+			<g id="connector63terminal">
+			</g>
+			<line id="connector64pin" class="st1" x1="419.8" y1="207.5" x2="462.8" y2="207.5"/>
+			<text transform="matrix(1 0 0 1 373.8926 209.5735)" class="st2 st3 st9">D3 PWM</text>
+			<g id="connector64terminal">
+			</g>
+			<line id="connector65pin" class="st1" x1="419.8" y1="229" x2="462.8" y2="229"/>
+			<text transform="matrix(1 0 0 1 402.3028 231.0481)" class="st2 st3 st9">D4</text>
+			<g id="connector65terminal">
+			</g>
+			<line id="connector66pin" class="st1" x1="419.8" y1="250.4" x2="462.8" y2="250.4"/>
+			<text transform="matrix(1 0 0 1 373.8926 252.5227)" class="st2 st3 st9">D5 PWM</text>
+			<g id="connector66terminal">
+			</g>
+			<line id="connector67pin" class="st1" x1="419.8" y1="271.9" x2="462.8" y2="271.9"/>
+			<text transform="matrix(1 0 0 1 373.8926 273.9992)" class="st2 st3 st9">D6 PWM</text>
+			<g id="connector67terminal">
+			</g>
+			<line id="connector68pin" class="st1" x1="419.8" y1="293.4" x2="462.8" y2="293.4"/>
+			<text transform="matrix(1 0 0 1 402.3028 295.4738)" class="st2 st3 st9">D7</text>
+			<g id="connector68terminal">
+			</g>
+			<line id="connector51pin" class="st1" x1="419.8" y1="314.9" x2="462.8" y2="314.9"/>
+			<text transform="matrix(1 0 0 1 402.3028 316.9485)" class="st2 st3 st9">D8</text>
+			<g id="connector51terminal">
+			</g>
+			<line id="connector52pin" class="st1" x1="419.8" y1="336.3" x2="462.8" y2="336.3"/>
+			<text transform="matrix(1 0 0 1 373.8926 338.4231)" class="st2 st3 st9">D9 PWM</text>
+			<g id="connector52terminal">
+			</g>
+			<line id="connector53pin" class="st1" x1="419.8" y1="357.8" x2="462.8" y2="357.8"/>
+			<text transform="matrix(1 0 0 1 351.2618 359.8977)" class="st2 st3 st9">D10 PWM/SS</text>
+			<g id="connector53terminal">
+			</g>
+			<line id="connector54pin" class="st1" x1="419.8" y1="379.3" x2="462.8" y2="379.3"/>
+			<text transform="matrix(1 0 0 1 339.2813 381.3723)" class="st2 st3 st9">D11 PWM/MOSI</text>
+			<g id="connector54terminal">
+			</g>
+			<line id="connector55pin" class="st1" x1="419.8" y1="400.8" x2="462.8" y2="400.8"/>
+			<text transform="matrix(1 0 0 1 366.92 402.8469)" class="st2 st3 st9">D12/MISO</text>
+			<g id="connector55terminal">
+			</g>
+			<line id="connector41pin" class="st10" x1="419.8" y1="422.2" x2="462.8" y2="422.2"/>
+			<rect id="connector41terminal" x="462.8" y="421.2" class="st10" width="2.1" height="2.1"/>
+			<line id="connector56pin" class="st1" x1="419.8" y1="422.2" x2="462.8" y2="422.2"/>
+			<text transform="matrix(1 0 0 1 372.1348 424.3215)" class="st2 st3 st9">D13/SCK</text>
+			<g id="connector56terminal">
+			</g>
+			<line id="connector43pin" class="st10" x1="142.7" y1="143.1" x2="185.7" y2="143.1"/>
+			<rect id="connector43terminal" x="140.7" y="142" class="st10" width="2.1" height="2.1"/>
+			<line id="connector85pin" class="st1" x1="142.7" y1="143.1" x2="185.7" y2="143.1"/>
+			<text transform="matrix(1 0 0 1 189.8653 145.1496)" class="st2 st3 st9">RESET</text>
+			<g id="connector85terminal">
+			</g>
+			<line id="connector49pin" class="st1" x1="142.7" y1="164.5" x2="185.7" y2="164.5"/>
+			<text transform="matrix(1 0 0 1 189.8653 166.6243)" class="st2 st3 st9">RESET2</text>
+			<rect id="connector49terminal" x="140.7" y="163.5" class="st10" width="2.1" height="2.1"/>
+			<line id="connector58pin" class="st1" x1="142.7" y1="186" x2="185.7" y2="186"/>
+			<text transform="matrix(1 0 0 1 189.8653 188.0989)" class="st2 st3 st9">AREF</text>
+			<g id="connector58terminal">
+			</g>
+			<line id="connector84pin" class="st1" x1="142.7" y1="207.5" x2="185.7" y2="207.5"/>
+			<text transform="matrix(1 0 0 1 189.8653 209.5735)" class="st2 st3 st9">ioref</text>
+			<g id="connector84terminal">
+			</g>
+			<line id="connector0pin_3_" class="st1" x1="142.7" y1="250.4" x2="185.7" y2="250.4"/>
+			<text transform="matrix(1 0 0 1 189.8653 252.5227)" class="st2 st3 st9">A0</text>
+			<g id="connector0terminal_3_">
+			</g>
+			<line id="connector1pin_3_" class="st1" x1="142.7" y1="271.9" x2="185.7" y2="271.9"/>
+			<text transform="matrix(1 0 0 1 189.8653 273.9992)" class="st2 st3 st9">A1</text>
+			<g id="connector1terminal_3_">
+			</g>
+			<line id="connector2pin_1_" class="st1" x1="142.7" y1="293.4" x2="185.7" y2="293.4"/>
+			<text transform="matrix(1 0 0 1 189.8653 295.4738)" class="st2 st3 st9">A2</text>
+			<g id="connector2terminal_1_">
+			</g>
+			<line id="connector3pin" class="st1" x1="142.7" y1="314.9" x2="185.7" y2="314.9"/>
+			<text transform="matrix(1 0 0 1 189.8653 316.9485)" class="st2 st3 st9">A3</text>
+			<g id="connector3terminal">
+			</g>
+			<line id="connector48pin" class="st10" x1="142.7" y1="336.3" x2="185.7" y2="336.3"/>
+			<rect id="connector48terminal" x="140.7" y="335.3" class="st10" width="2.1" height="2.1"/>
+			<line id="connector45pin" class="st10" x1="142.7" y1="336.3" x2="185.7" y2="336.3"/>
+			<rect id="connector45terminal" x="140.7" y="335.3" class="st10" width="2.1" height="2.1"/>
+			<line id="connector4pin" class="st10" x1="142.7" y1="336.3" x2="185.7" y2="336.3"/>
+			<g id="connector4terminal">
+			</g>
+			<line id="connector39pin" class="st10" x1="142.7" y1="336.3" x2="185.7" y2="336.3"/>
+			<rect id="connector39terminal" x="140.7" y="335.3" class="st10" width="2.1" height="2.1"/>
+			<line id="connector47pin" class="st10" x1="142.7" y1="336.3" x2="185.7" y2="336.3"/>
+			<rect id="connector47terminal" x="140.7" y="335.3" class="st10" width="2.1" height="2.1"/>
+			<line id="connector42pin" class="st10" x1="142.7" y1="336.3" x2="185.7" y2="336.3"/>
+			<rect id="connector42terminal" x="140.7" y="335.3" class="st10" width="2.1" height="2.1"/>
+			<line id="connector59pin" class="st1" x1="142.7" y1="336.3" x2="185.7" y2="336.3"/>
+			<text transform="matrix(1 0 0 1 189.8653 338.4231)" class="st2 st3 st9">A4/SDA</text>
+			<g id="connector59terminal">
+			</g>
+			<line id="connector5pin" class="st10" x1="142.7" y1="357.8" x2="185.7" y2="357.8"/>
+			<g id="connector5terminal">
+			</g>
+			<line id="connector60pin" class="st1" x1="142.7" y1="357.8" x2="185.7" y2="357.8"/>
+			<text transform="matrix(1 0 0 1 189.8653 359.8977)" class="st2 st3 st9">A5/SCL</text>
+			<g id="connector60terminal">
+			</g>
+			<line id="connector91pin" class="st1" x1="142.7" y1="465.2" x2="185.7" y2="465.2"/>
+			<text transform="matrix(1 0 0 1 189.8653 467.2707)" class="st2 st3 st9">N/C</text>
+			<g id="connector91terminal">
+			</g>
+			<line id="connector88pin" class="st10" x1="313.5" y1="507.1" x2="313.5" y2="550"/>
+			<g id="connector88terminal">
+			</g>
+			<line id="connector57pin" class="st10" x1="313.5" y1="507.1" x2="313.5" y2="550"/>
+			<g id="connector57terminal">
+			</g>
+			<line id="connector44pin" class="st10" x1="313.5" y1="507.1" x2="313.5" y2="550"/>
+			<rect id="connector44terminal" x="312.5" y="550" class="st10" width="2.1" height="2.1"/>
+			<line id="connector50pin" class="st10" x1="313.5" y1="507.1" x2="313.5" y2="550"/>
+			<rect id="connector50terminal" x="312.5" y="550" class="st10" width="2.1" height="2.1"/>
+			<line id="connector89pin" class="st1" x1="313.5" y1="507.1" x2="313.5" y2="550"/>
+			<g transform="matrix(1, 0, 0, 1, 58.2999, 149.45)">
+				<g>
+					<g transform="rotate(270)">
+						<g>
+							<text transform="matrix(1 0 0 1 -353.4672 257.2822)" class="st2 st3 st9">GND</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<g id="connector89terminal">
+			</g>
+			<line id="connector86pin" class="st1" x1="249.1" y1="58.2" x2="249.1" y2="101.2"/>
+			<g transform="matrix(1, 0, 0, 1, 36.6999, 16.15)">
+				<g>
+					<g transform="rotate(270)">
+						<g>
+							<text transform="matrix(1 0 0 1 -107.7594 214.4584)" class="st2 st3 st9">3V3</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<g id="connector86terminal">
+			</g>
+			<line id="connector40pin" class="st10" x1="292" y1="58.2" x2="292" y2="101.2"/>
+			<rect id="connector40terminal" x="291" y="56.1" class="st10" width="2.1" height="2.1"/>
+			<line id="connector46pin" class="st10" x1="292" y1="58.2" x2="292" y2="101.2"/>
+			<rect id="connector46terminal" x="291" y="56.1" class="st10" width="2.1" height="2.1"/>
+			<line id="connector87pin" class="st1" x1="292" y1="58.2" x2="292" y2="101.2"/>
+			<g transform="matrix(1, 0, 0, 1, 51.0999, 16.15)">
+				<g>
+					<g transform="rotate(270)">
+						<g>
+							<text transform="matrix(1 0 0 1 -101.9508 243.0076)" class="st2 st3 st9">5V</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<g id="connector87terminal">
+			</g>
+			<line id="connector90pin" class="st1" x1="335" y1="58.2" x2="335" y2="101.2"/>
+			<g transform="matrix(1, 0, 0, 1, 65.4999, 16.15)">
+				<g>
+					<g transform="rotate(270)">
+						<g>
+							<text transform="matrix(1 0 0 1 -106.5875 271.5568)" class="st2 st3 st9">VIN</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<g id="connector90terminal">
+			</g>
+			<text id="label" transform="matrix(1 0 0 1 282.254 285.1828)" class="st3 st11">Arduino</text>
+			<text id="label_1_" transform="matrix(1 0 0 1 292.4727 298.7063)" class="st3 st11">Uno</text>
+			<text id="label_2_" transform="matrix(1 0 0 1 285.0821 312.2258)" class="st3 st11">(Rev3)</text>
+		</g>
+	</g>
+</g>
+<g>
+	<line class="st12" x1="365.1" y1="43" x2="365.1" y2="86"/>
+</g>
+<g>
+	<line class="st12" x1="172.6" y1="43" x2="365.1" y2="43"/>
+</g>
+<g>
+	<line class="st12" x1="171.8" y1="43" x2="172.6" y2="43"/>
+</g>
+<g>
+	<line class="st12" x1="171.8" y1="579.9" x2="386.5" y2="579.9"/>
+</g>
+<g>
+	<line class="st12" x1="171.8" y1="386.6" x2="171.8" y2="579.9"/>
+</g>
+<g>
+	<line class="st12" x1="0" y1="43" x2="0" y2="579.9"/>
+</g>
+<g>
+	<line class="st12" x1="0" y1="579.9" x2="386.5" y2="579.9"/>
+</g>
+<g>
+	<line class="st12" x1="44.5" y1="43" x2="0" y2="43"/>
+</g>
+<g>
+	<line class="st12" x1="42.9" y1="279.2" x2="44.5" y2="64.6"/>
+</g>
+<g>
+	<line class="st12" x1="42.9" y1="279.2" x2="42.9" y2="279.2"/>
+</g>
+<g>
+	<line class="st12" x1="214.7" y1="279.2" x2="128.8" y2="279.2"/>
+</g>
+<g>
+	<line class="st12" x1="128.8" y1="279.2" x2="128.8" y2="279.2"/>
+</g>
+<g>
+	<line class="st12" x1="171.8" y1="279.2" x2="128.8" y2="279.2"/>
+</g>
+<g>
+	<line class="st12" x1="171.8" y1="322.2" x2="171.8" y2="279.2"/>
+</g>
+<g id="partLabel">
+	<g transform="translate(30.9167,24.2666)">
+		<g id="schematicLabel">
+			<text transform="matrix(1 0 0 1 58.1628 59.3609)" class="st3 st13">R1</text>
+			<text transform="matrix(1 0 0 1 58.1628 74.273)" class="st3 st13">10kΩ</text>
+		</g>
+	</g>
+</g>
+<g id="partLabel_1_">
+	<g transform="translate(25.5002,78.0294)">
+		<g id="schematicLabel_1_">
+			<text transform="matrix(1 0 0 1 47.425 165.9496)" class="st3 st13">R2</text>
+			<text transform="matrix(1 0 0 1 47.425 180.8637)" class="st3 st13">1MΩ</text>
+		</g>
+	</g>
+</g>
+<g id="partLabel_2_">
+	<g transform="translate(34.5666,112.907)">
+		<g id="schematicLabel_2_">
+			<text transform="matrix(1 0 0 1 65.3996 235.0994)" class="st3 st13">C1</text>
+			<text transform="matrix(1 0 0 1 65.3996 250.0134)" class="st3 st13">100nF</text>
+		</g>
+	</g>
+</g>
+</svg>
