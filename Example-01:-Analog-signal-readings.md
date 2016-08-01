@@ -11,7 +11,7 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 
 In this example we will create sort of absolute [rotary encoder](https://en.wikipedia.org/wiki/Rotary_encoder) using potentiometer and KeyDetector library. Rotation of the knob results in printing its current position and direction of rotation. The whole range of rotation is divided into several segments with the middle points at 25%, 50%, 75% and 100% of the range. Hence the segments: `[12.5% .. 37.5%]`, `[37.5% .. 62.5%]`, `[62.5% .. 87.5%]`, `[87.5% .. 100%]`. Once the bounds of segments are crossed the output is printed.
 
-ADC (analog-to-digital converter) used in Arduino UNO has resolution of 10-bit, so aforementioned ranges correspond to the following levels of signal read from analog input: `[127 .. 383]`, `[383 .. 639]`, `[639 .. 895]`, `[895 .. 1023]` (with middle points at 255, 511, 767 and 1023 accordingly).
+ADC (analog-to-digital converter) used in Arduino UNO has resolution of 10-bit, so aforementioned ranges correspond to the following levels of signal read from analog input: `[127 .. 383]`, `[383 .. 639]`, `[639 .. 895]`, `[895 .. 1023]` (with middle points at 255, 511, 767 and 1023 respectively).
 
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_01_pot_RC_help-01_range.png)
 
