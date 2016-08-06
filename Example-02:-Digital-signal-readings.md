@@ -21,9 +21,13 @@ This example shows how KeyDetector can be used to detect single and continuous p
 
 Schematic is simple. Each switch is connected to the input pin of Arduino using pulldown resistor. You may wish to implement additional debounce filtering to minify chances of false readings at the moment of button press.
 
+![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_02_digital_schem_edited_1400.png)
+
 ## Breadboard
 
 Connect one terminal of each momentary switch both to its corresponding Arduino input pin (2, 3, or 4) and to ground through 220Ohm pulldown resistor. Connect the opposite terminal to 5V.
+
+![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_02_digital_bb.png)
 
 ## Sketch
 
