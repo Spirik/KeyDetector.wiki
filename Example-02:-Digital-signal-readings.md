@@ -25,7 +25,7 @@ Schematic is simple. Each switch is connected to the input pin of Arduino using 
 
 ## Breadboard
 
-Connect one terminal of each momentary switch both to its corresponding Arduino input pin (2, 3, or 4) and to ground through 220Ohm pulldown resistor. Connect the opposite terminal to 5V.
+Connect one terminal of each momentary switch both to its corresponding Arduino input pin (2, 3, or 4) and to ground through 10kOhm pulldown resistor. Connect the opposite terminal to 5V.
 
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_02_digital_bb.png)
 
