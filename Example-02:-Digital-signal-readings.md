@@ -36,3 +36,5 @@ Documented sketch is supplied with the library and can be found at "examples/Exa
 ## Run
 
 After compiling and uploading sketch to Arduino, open Serial Monitor and start pressing the buttons. Message `Button X pressed!` (where `X` is the name of the button, being `A`, `B`, or `C`) will be printed for each button press. If you press and hold the button in a pressed state for some time, after about 1s message `Button X remains pressed` will be printed, and it will be continuously repeated with 0.5s interval while button remains in pressed state.
+
+![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_02_digital_output_edited_1400.png)
