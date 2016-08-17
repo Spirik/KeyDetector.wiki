@@ -1,3 +1,5 @@
+![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_02_digital_hero_edited_1400.jpg)
+
 Additional documentation for an [example](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-02_Digital/Example-02_Digital.ino) supplied with the KeyDetector library that demonstrates use of a library to get digital signal readings.
 
 * [About](#about)
