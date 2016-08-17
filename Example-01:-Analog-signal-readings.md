@@ -1,3 +1,5 @@
+![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_01_pot_RC_hero-v1_edited_1400.jpg)
+
 Additional documentation for an [example](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-01_Analog/Example-01_Analog.ino) supplied with the KeyDetector library that demonstrates use of a library to get analog signal readings.
 
 * [About](#about)
