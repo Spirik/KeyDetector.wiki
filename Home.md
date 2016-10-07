@@ -4,3 +4,4 @@ This wiki extends the information provided in [Readme](https://github.com/Spirik
 
 * [[Example 01: Analog signal readings|Example-01:-Analog-signal-readings]]
 * [[Example 02: Digital signal readings|Example-02:-Digital-signal-readings]]
+* [[Example 03: Multiplexed signal readings|Example-03:-Multiplexed-signal-readings]]
