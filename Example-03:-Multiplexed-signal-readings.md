@@ -1,0 +1,43 @@
+![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_hero_edited_1400.jpg)
+
+Additional documentation for an [example](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-03_Multiplexed) supplied with the KeyDetector library that demonstrates how to encode digital signal into single analog line and decode it using library.
+
+* [About](#about)
+* [Parts List](#parts-list)
+* [Multiplex](#multiplex)
+* [Demultiplex](#multiplex)
+* [Run](#run)
+
+## About
+
+## Parts List
+
+* Arduino Pro Mini (ATmega328/3.3V/8MHz) or compatible
+* Arduino UNO or compatible
+* [USB Host Shield for Arduino Pro Mini](http://shop.tkjelectronics.dk/product_info.php?products_id=45)
+* Two 10kOhm resistors
+* Four 20kOhm resistors
+* Two 1MOhm resistors
+* Two 100nF capacitors
+
+## Multiplex
+
+### 3-bit DAC
+
+### RC Low-pass Filter
+
+### Schematic
+
+### Breadboard
+
+### Sketch
+
+## Demultiplex
+
+### Schematic
+
+### Breadboard
+
+### Sketch
+
+## Run
