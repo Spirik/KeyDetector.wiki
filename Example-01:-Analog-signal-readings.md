@@ -42,7 +42,7 @@ Connect middle leg of potentiometer through 10kOhm resistor to analog input `A0`
 
 ## Sketch
 
-Documented sketch is supplied with the library and can be found at "examples/Example-01_Analog/[Example-01_Analog.ino](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-01_Analog/Example-01_Analog.ino)".
+Annotated sketch is supplied with the library and can be found at "examples/Example-01_Analog/[Example-01_Analog.ino](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-01_Analog/Example-01_Analog.ino)".
 
 ## Run
 
