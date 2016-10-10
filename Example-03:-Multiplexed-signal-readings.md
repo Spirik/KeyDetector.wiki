@@ -14,9 +14,9 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 
 ## Parts List
 
-* Arduino Pro Mini (ATmega328/3.3V/8MHz) or compatible
+* Arduino equipped with ATmega328 controller (UNO, Pro, Pro Mini, etc.); Arduino Pro Mini (ATmega328/3.3V/8MHz) was used in the example
+* USB Host Shield compatible with aforementioned Arduino; [USB Host Shield for Arduino Pro Mini](http://shop.tkjelectronics.dk/product_info.php?products_id=45) was used in the example
 * Arduino UNO or compatible
-* [USB Host Shield for Arduino Pro Mini](http://shop.tkjelectronics.dk/product_info.php?products_id=45)
 * Two 10kOhm resistors
 * Four 20kOhm resistors
 * Two 1MOhm resistors
