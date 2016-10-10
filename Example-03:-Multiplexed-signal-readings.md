@@ -6,6 +6,8 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 * [Parts List](#parts-list)
 * [Multiplex](#multiplex)
 * [Demultiplex](#multiplex)
+* [Complete schematic](#complete-schematic)
+* [Complete breadboard](#complete-breadboard)
 * [Run](#run)
 
 ## About
@@ -26,18 +28,14 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 
 ### RC Low-pass Filter
 
-### Schematic
-
-### Breadboard
-
 ### Sketch
 
 ## Demultiplex
 
-### Schematic
-
-### Breadboard
-
 ### Sketch
+
+## Complete schematic
+
+## Complete breadboard
 
 ## Run
