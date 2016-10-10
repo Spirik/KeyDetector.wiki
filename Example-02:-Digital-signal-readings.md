@@ -33,7 +33,7 @@ Connect one terminal of each momentary switch both to its corresponding Arduino 
 
 ## Sketch
 
-Documented sketch is supplied with the library and can be found at "examples/Example-02_Digital/[Example-02_Digital.ino](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-02_Digital/Example-02_Digital.ino)".
+Annotated sketch is supplied with the library and can be found at "examples/Example-02_Digital/[Example-02_Digital.ino](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-02_Digital/Example-02_Digital.ino)".
 
 ## Run
 
