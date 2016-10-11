@@ -28,7 +28,7 @@ We will use KeyDetector to listen for the signal to fall into one of these range
 
 ## Schematic
 
-Schematic for this example is very simple. Resistor R2 and capacitor C1 form optional low-pass [RC-filter](https://en.wikipedia.org/wiki/Low-pass_filter#RC_filter). It helps to smoothen any transient processes or ripple that may occur during pot rotation. You may opt not to implement one (or implement version with another R, C values - I just used ones that happened to be in possession at the time).
+Schematic for this example is very simple. Resistor R2 and capacitor C1 form optional low-pass [RC filter](https://en.wikipedia.org/wiki/Low-pass_filter#RC_filter). It helps to smoothen any transient processes or ripple that may occur during pot rotation. You may opt not to implement one (or implement version with another R, C values - I just used ones that happened to be in possession at the time).
 
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_01_pot_RC_schem_edited_1400.png)
 
@@ -36,7 +36,7 @@ Schematic for this example is very simple. Resistor R2 and capacitor C1 form opt
 
 Connect two side legs of potentiometer: one to 5V and other to ground.
 
-Connect middle leg of potentiometer through 10kOhm resistor to analog input `A0`. Connect capacitor in parallel with the load (in this case in parallel with `A0` input of Arduino): connect anode of capacitor to `A0` pin and cathode to ground (if you're using ceramic capacitor you don't have to worry about polarity). Resistor and capacitor form low-pass RC-filter. If you'll choose not to implement one, connect middle leg of potentiometer directly to the `A0` pin.
+Connect middle leg of potentiometer through 10kOhm resistor to analog input `A0`. Connect capacitor in parallel with the load (in this case in parallel with `A0` input of Arduino): connect anode of capacitor to `A0` pin and cathode to ground (if you're using ceramic capacitor you don't have to worry about polarity). Resistor and capacitor form low-pass RC filter. If you'll choose not to implement one, connect middle leg of potentiometer directly to the `A0` pin.
 
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_01_pot_RC_bb.png)
 
