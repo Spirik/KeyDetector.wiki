@@ -6,8 +6,7 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 * [Parts List](#parts-list)
 * [Multiplex](#multiplex)
 * [Demultiplex](#multiplex)
-* [Complete schematic](#complete-schematic)
-* [Complete breadboard](#complete-breadboard)
+* [Complete schematic and breadboard](#complete-schematic-and-breadboard)
 * [Run](#run)
 
 ## About
@@ -16,6 +15,8 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 
 * Arduino equipped with ATmega328 controller (UNO, Pro, Pro Mini, etc.); Arduino Pro Mini (ATmega328/3.3V/8MHz) was used in the example
 * USB Host Shield compatible with aforementioned Arduino; [USB Host Shield for Arduino Pro Mini](http://shop.tkjelectronics.dk/product_info.php?products_id=45) was used in the example
+* [Controller](https://github.com/felis/USB_Host_Shield_2.0/wiki/PS3-Information) (PS3 DualShock 3, Navigation Controller or compatible)
+* Compatible [Bluetooth dongle](https://github.com/felis/USB_Host_Shield_2.0/wiki/Bluetooth-dongles); HAMA H-104890 was used in the example
 * Arduino UNO or compatible
 * Two 10kOhm resistors
 * Four 20kOhm resistors
@@ -26,7 +27,7 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 
 ### 3-bit DAC
 
-### RC Low-pass Filter
+### Low-pass RC filter
 
 ### Sketch
 
@@ -34,8 +35,10 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 
 ### Sketch
 
-## Complete schematic
+## Complete schematic and breadboard
 
-## Complete breadboard
+### Schematic
+
+### Breadboard
 
 ## Run
