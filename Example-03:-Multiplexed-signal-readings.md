@@ -11,6 +11,14 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 
 ## About
 
+This is more of a real life example. Imagine you want to control your project with wireless controller, such as, for example, PS3 DualShock or Navigation Controller. You decided to use [USB Host Shield Library 2.0](https://github.com/felis/USB_Host_Shield_2.0) with compatible USB Host shield for your Arduino and a Bluetooth dongle. There are quite a bit of [documentation](https://github.com/felis/USB_Host_Shield_2.0/wiki/PS3-Information) out there on how to achieve that, and a basic [example](https://github.com/felis/USB_Host_Shield_2.0/blob/master/examples/Bluetooth/PS3BT/PS3BT.ino) that comes with USB Host Shield Library 2.0. But what if for some reason you decided to divide your project into two parts (or modules): Control module, responsible for interaction with PS3 controller, and Main module, which will hold primary logic of your sketch. This may be an option in case, for example, when there are simply not enough space left for your own primary sketch after including USB Host Shield Library 2.0.
+
+So you’re left with two modules that need to be somehow connected in order for Main module to receive data from Control module. If you find yourself in a situation with limited pin-budget, you may want to multiplex control signals from digital buttons of your controller (connected to Control module) into single analog line. That way you’ll be able to connect modules with (almost) only one wire (not counting power and GND wires as well as any other analog signals you may want to transmit from the controller, such as stick coordinates).
+
+In this example we’ll see how to encode (or multiplex) digital signals into analog signal as well as how to decode (or demultiplex) it back on the receiving end using KeyDetector library. Additionally we’ll transmit signals form analog stick of the PS3 controller with the use of PWM to analog conversion.
+
+> **Note:** in order to proceed with this example it’s highly recommended that you’ll get familiar with how to use USB Host Shield Library 2.0 and how to set it up to operate with Bluetooth connected controller.
+
 ## Parts List
 
 * Arduino equipped with ATmega328 controller (UNO, Pro, Pro Mini, etc.); Arduino Pro Mini (ATmega328/3.3V/8MHz) was used in the example
