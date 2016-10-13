@@ -19,6 +19,8 @@ So you’re left with two modules that need to be somehow connected in order for
 
 In this example we’ll see how to encode (or multiplex) digital signals into analog signal as well as how to decode (or demultiplex) it back on the receiving end using KeyDetector library. Additionally we’ll transmit signals form analog stick of the PS3 controller with the use of PWM to analog conversion.
 
+![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_help-02_modules.png)
+
 > **Note:** in order to proceed with this example it’s highly recommended that you’ll get familiar with how to use USB Host Shield Library 2.0 and how to set it up to operate with Bluetooth connected controller.
 
 ## Parts List
