@@ -37,6 +37,12 @@ In this example we’ll see how to encode (or multiplex) digital signals into an
 
 ## Multiplex
 
+First, lets assemble Control module. Attach USB Host Shield to your Arduino equipped with ATMega328 controller. Arduino Pro Mini was used in this example, however it may be similar or compatible board. Restriction to use ATMega328 is essential because of specific direct port manipulation used in the example. Connect your controller via Bluetooth to USB Host Shield (refer to appropriate guides on how to do that) and make sure your set up is working (use basic examples that come with the USB Host Shield Library 2.0 for testing). PS3 Navigation Controller was used in this example (DualShock 3 should also work without the need for altering the source code).
+
+This set up will provide us with the way to detect presses of controller buttons and get coordinates of its analog joystick. Now we need a way to transmit this data to the adjacent Arduino, which forms Main module. One possible way to do this is to use multiplexing.
+
+Multiplexing here is essentially encoding digital signals that come from different buttons of the controller to the different levels of the analog signal, that can be transmitted through a single wire. In order to achieve that, we need a way to perform Digital to Analog conversion. We will construct a simple [R-2R resistor ladder DAC](https://en.wikipedia.org/wiki/Resistor_ladder) for this matter. For the sake of simplicity lets assume we need to detect keypresses of the following buttons: D-pad (top, right, bottom, and left arrows), X key, O key; six buttons in total plus one additional signal level for the state of no buttons pressed. Minimal resolution of the DAC that will allow us to encode that many signal levels (namely seven) equals 3-bit. In theory that gives us the ability to encode as many as 8 different levels. So we got ourselves one spare here.
+
 ### 3-bit DAC
 
 ### Low-pass RC filter
