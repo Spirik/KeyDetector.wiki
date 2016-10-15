@@ -79,7 +79,7 @@ To transmit values of the analog stick (the only stick available on the Navigati
 
 Values of the resistor and capacitor were calculated using online [PWM conversion tool](http://sim.okawa-denshi.jp/en/PWMtool.php) given the output frequency of the PWM-enabled pins 5 and 6 at 980Hz for ATMega328 operating at 16MHz. Although Arduino Pro Mini, used in this example, is clocked at 8MHz with PWM pins 5 and 6 at 490MHz, the chosen R and C values appears to be suitable for this case too.
 
-![3-bit R-2R Ladder DAC](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_RC_canvas_1400.png)
+![Low-pass RC filters](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_RC_canvas_1400.png)
 
 Connect one of the RC filters to output pin 5 of Arduino Pro Mini (that will transmit X coordinate) and the other to pin 6 (that will transmit Y coordinate).
 
@@ -97,8 +97,22 @@ Annotated sketch for Main module is supplied with the library and can be found a
 
 ## Complete schematic and breadboard
 
+Connect output of the 3-bit DAC to pin A2 of the Arduino UNO; connect output of the RC filters to pin A1 (for X coordinate) and pin A0 (for Y coordinate). That is the only signal lines we use to transmit data from Control module to Main module. And if we opted not to transmit analog stick coordinates, we would left with only one signal line, holding state of 6 pressed buttons.
+
+By increasing the resolution of the DAC we can easily ramp up the amount of maximum signal levels encoded into single analog line. The reasonable maximum bandwidth of R-2R ladder built using discrete components (resistors with 1% accuracy) equals to 5-bit, which is enough to encode up to 32 different signal levels, that should suffice for most of the gamepads out there. With bit counts beyond this the cost of ever increasing precision resistors may become restraining factor.
+
+Connect GND and power lines as follows. Voltage for Control module is supplied through the 5V pin of Arduino UNO connected to RAW pin of Arduino Pro Mini. Also note the line that goes from VCC pin of Arduino Pro Mini to AREF pin of Arduino UNO. It is used to configure the [reference voltage](https://www.arduino.cc/en/Reference/AnalogReference) used for analog input (i.e. the value used as the top of the input range): `analogReference(EXTERNAL)`.
+
 ### Schematic
+
+![Complete schematic](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_Complete_schem_edited.png)
 
 ### Breadboard
 
+> Note that USB Host Shield with Bluetooth dongle is not shown on the following breadboard (it should, of course, be attached to Arduino Pro Mini).
+
+![Complete breadboard](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_Complete_bb_edited.png)
+
 ## Run
+
+Compile and upload `Example-03-1_Mux.ino` sketch to Arduino Pro Mini, and `Example-03-2_Demux.ino` to Arduino UNO. Leave Arduino UNO (a.k.a. “Main module”) connected to USB of your developer machine, open Serial Monitor and power up PS3 controller. Make sure it successfully connects to Arduino Pro Mini with USB Host Shield (a.k.a. “Control module”). Start pressing the buttons on the PS3 controller and moving the joystick. Name of the button (`UP`, `RIGHT`, `DOWN`, `LEFT`, `O`, `X`) being currently pressed will be printed. Position of the joystick, as it being moved, will be printed as well.
