@@ -55,7 +55,7 @@ Our DAC comprises of set of two 10kOhm and four 20kOhm resistors, connected as f
 
 ![3-bit R-2R Ladder DAC](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_DAC_canvas_1400.png)
 
-> **Note on the tolerance (accuracy) of the resistors.** Using resistors with 1% inaccuracy should suffice for the 5-bit R-2R resistor ladder DAC, and resistors with inaccuracy up to 5% - for 3-bit DAC (such as one described here). However, should you find any of the signal instability (such as false readings or signal ripple) try to increase `analogThreshold` value submitted to `KeyDetector` during initialization.
+> **Note on tolerance (accuracy) of the resistors.** Using resistors with 1% inaccuracy should suffice for the 5-bit R-2R resistor ladder DAC, and resistors with inaccuracy up to 5% - for 3-bit DAC (such as one described here). However, should you find any of the signal instability (such as false readings or signal ripple) try to increase `analogThreshold` value submitted to `KeyDetector` during initialization.
 
 > When writing this example 20kOhm resistors with 5% tolerance and 10kOhm resistors with 1% tolerance were used. Actual measurements showed that 20kOhm resistors had resistance of around 19.7kOhm and 10kOhm - around 9.9kOhm. Both measured values fall well within specification. More so, taking value of 9.9kOhm for R, 2R equals to 19.8kOhm, which is really close to the actual measured 19.7kOhm value (more specifically being within 0.5% tolerance). That is well within recommended tolerances for 3-bit R-2R DAC.
 
@@ -85,9 +85,15 @@ Connect one of the RC filters to output pin 5 of Arduino Pro Mini (that will tra
 
 ### Sketch
 
+Annotated sketch for Control module is supplied with the library and can be found at "examples/Example-03_Multiplexed/Example-03-1_Mux/[Example-03-1_Mux.ino](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-03_Multiplexed/Example-03-1_Mux/Example-03-1_Mux.ino)".
+
 ## Demultiplex
 
+Main module in this example is comprised of single Arduino UNO that receives multiplexed signal of the buttons pressed from the Control module and decodes it using KeyDetector library. It also receives two axis signals from the analog stick of the controller.
+
 ### Sketch
+
+Annotated sketch for Main module is supplied with the library and can be found at "examples/Example-03_Multiplexed/Example-03-2_Demux/[Example-03-2_Demux.ino](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-03_Multiplexed/Example-03-2_Demux/Example-03-2_Demux.ino)".
 
 ## Complete schematic and breadboard
 
