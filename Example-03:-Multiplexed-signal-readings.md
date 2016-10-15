@@ -19,7 +19,7 @@ So you’re left with two modules that need to be somehow connected in order for
 
 In this example we’ll see how to encode (or multiplex) digital signals into analog signal as well as how to decode (or demultiplex) it back on the receiving end using KeyDetector library. Additionally we’ll transmit signals form analog stick of the PS3 controller with the use of PWM to analog conversion.
 
-![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_help-02_modules.png)
+![Functional block diagram of the set up](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_help-02_modules.png)
 
 > **Note:** in order to proceed with this example it’s highly recommended that you’ll get familiar with how to use USB Host Shield Library 2.0 and how to set it up to operate with Bluetooth connected controller.
 
@@ -41,9 +41,37 @@ First, lets assemble Control module. Attach USB Host Shield to your Arduino equi
 
 This set up will provide us with the way to detect presses of controller buttons and get coordinates of its analog joystick. Now we need a way to transmit this data to the adjacent Arduino, which forms Main module. One possible way to do this is to use multiplexing.
 
-Multiplexing here is essentially encoding digital signals that come from different buttons of the controller to the different levels of the analog signal, that can be transmitted through a single wire. In order to achieve that, we need a way to perform Digital to Analog conversion. We will construct a simple [R-2R resistor ladder DAC](https://en.wikipedia.org/wiki/Resistor_ladder) for this matter. For the sake of simplicity lets assume we need to detect keypresses of the following buttons: D-pad (top, right, bottom, and left arrows), X key, O key; six buttons in total plus one additional signal level for the state of no buttons pressed. Minimal resolution of the DAC that will allow us to encode that many signal levels (namely seven) equals 3-bit. In theory that gives us the ability to encode as many as 8 different levels. So we got ourselves one spare here.
+Multiplexing here is essentially encoding digital signals that come from different buttons of the controller to the different levels of the analog signal, that can be transmitted through a single wire. In order to achieve that, we need a way to perform digital-to-analog conversion. We will construct a simple [R-2R resistor ladder DAC](https://en.wikipedia.org/wiki/Resistor_ladder) for this matter. For the sake of simplicity lets assume we need to detect keypresses of the following buttons: D-pad (top, right, bottom, and left arrows), X key, O key; six buttons in total plus one additional signal level for the state of no buttons pressed. Minimal resolution of the DAC that will allow us to encode that many signal levels (namely seven) equals 3-bit. In theory that gives us the ability to encode as many as 8 different levels. So we got ourselves one spare here.
 
 ### 3-bit DAC
+
+As per [Wikipedia](https://en.wikipedia.org/wiki/Resistor_ladder):
+
+> An R–2R Ladder is a simple and inexpensive way to perform digital-to-analog conversion, using repetitive arrangements of precise resistor networks in a ladder-like configuration.
+
+3 digital bit inputs (A0, A1, A2) are switched between V=0 (logic 0) and V=Vref (logic 1) levels, where Vref=3.3V in case of Arduino Pro Mini board used in the example. The R–2R network causes these digital bits to be weighted in their contribution to the output voltage Vout.
+
+Our DAC comprises of set of two 10kOhm and four 20kOhm resistors, connected as follows:
+
+![3-bit R-2R Ladder DAC](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_DAC_canvas_1400.png)
+
+> **Note on the tolerance (accuracy) of the resistors.** Using resistors with 1% inaccuracy should suffice for the 5-bit R-2R resistor ladder DAC, and resistors with inaccuracy up to 5% - for 3-bit DAC (such as one described here). However, should you find any of the signal instability (such as false readings or signal ripple) try to increase `analogThreshold` value submitted to `KeyDetector` during initialization.
+
+> When writing this example 20kOhm resistors with 5% tolerance and 10kOhm resistors with 1% tolerance were used. Actual measurements showed that 20kOhm resistors had resistance of around 19.7kOhm and 10kOhm - around 9.9kOhm. Both measured values fall well within specification. More so, taking value of 9.9kOhm for R, 2R equals to 19.8kOhm, which is really close to the actual measured 19.7kOhm value (more specifically being within 0.5% tolerance). That is well within recommended tolerances for 3-bit R-2R DAC.
+
+> More details on accuracy of R-2R resistor ladders can be found on [Wikipedia](https://en.wikipedia.org/wiki/Resistor_ladder#Accuracy_of_R.E2.80.932R_resistor_ladders).
+
+In the sketch we will set the values of DAC input bits A0, A1, A2 according to the button currently pressed on the controller.
+
+E.g. Up button will correspond to pin states (A2,A1,A0)=(0,0,1), effectively presented as binary code 001 (with A0 being the least significant bit, LSB; and A2 - the most significant bit, MSB). Similarly, Right button will correspond to code 010, Down - 011, etc.
+
+Tricky part here is to set all three output pins of Arduino, which connected to input pins of DAC, simultaneously, to prevent false codes being encoded during pin state change. Using standard `digitalWrite()` routines for each of the pins won’t suffice. So we’ll use [direct port manipulation](https://www.arduino.cc/en/Reference/PortManipulation) instead. Connect A0, A1, A2 input pins of DAC to A0, A1, A2 pins of Arduino Mini Pro respectively. You can set these pins by writing to three lower bits of PORTC register of ATMega328 - that means that we can write our conceived earlier binary codes directly to PORTC, e.g. `PORTC = B000000001` (or `PORTC = 1`) for Up button, `PORTC = B000000010` (or `PORTC = 2`) for Right button, etc.
+
+Output analog signal Vout of the DAC is then supplied to the standard analog input pin of receiving Arduino (our Main module), which is equipped with 10-bit ADC. The value is then decoded using KeyDetector library to restore the state of currently pressed button.
+
+Relation of A0, A1, A2 pin states, binary codes, PORTC values and output value of the DAC (supplied to the 10-bit ADC of receiving Arduino) is shown on the following diagram:
+
+![Port manipulation and DAC-ADC conversion](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_help-01_range.png)
 
 ### Low-pass RC filter
 
