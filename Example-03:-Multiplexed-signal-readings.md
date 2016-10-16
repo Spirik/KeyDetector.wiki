@@ -47,9 +47,9 @@ Multiplexing here is essentially encoding digital signals that come from differe
 
 As per [Wikipedia](https://en.wikipedia.org/wiki/Resistor_ladder):
 
-> An R–2R Ladder is a simple and inexpensive way to perform digital-to-analog conversion, using repetitive arrangements of precise resistor networks in a ladder-like configuration.
+> An R-2R Ladder is a simple and inexpensive way to perform digital-to-analog conversion, using repetitive arrangements of precise resistor networks in a ladder-like configuration.
 
-3 digital bit inputs (A0, A1, A2) are switched between V=0 (logic 0) and V=Vref (logic 1) levels, where Vref=3.3V in case of Arduino Pro Mini board used in the example. The R–2R network causes these digital bits to be weighted in their contribution to the output voltage Vout.
+3 digital bit inputs (A0, A1, A2) are switched between V=0 (logic 0) and V=Vref (logic 1) levels, where Vref=3.3V in case of Arduino Pro Mini board used in the example. The R-2R network causes these digital bits to be weighted in their contribution to the output voltage Vout.
 
 Our DAC comprises of set of two 10kOhm and four 20kOhm resistors, connected as follows:
 
