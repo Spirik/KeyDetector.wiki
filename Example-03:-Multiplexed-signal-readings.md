@@ -116,3 +116,5 @@ Connect GND and power lines as follows. Voltage for Control module is supplied t
 ## Run
 
 Compile and upload `Example-03-1_Mux.ino` sketch to Arduino Pro Mini, and `Example-03-2_Demux.ino` to Arduino UNO. Leave Arduino UNO (a.k.a. “Main module”) connected to USB of your developer machine, open Serial Monitor and power up PS3 controller. Make sure it successfully connects to Arduino Pro Mini with USB Host Shield (a.k.a. “Control module”). Start pressing the buttons on the PS3 controller and moving the joystick. Name of the button (`UP`, `RIGHT`, `DOWN`, `LEFT`, `O`, `X`) being currently pressed will be printed. Position of the joystick, as it being moved, will be printed as well.
+
+![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_output-v2_edited_1400.png)
