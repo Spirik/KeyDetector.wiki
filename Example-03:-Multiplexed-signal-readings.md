@@ -77,7 +77,7 @@ Relation of A0, A1, A2 pin states, binary codes, PORTC values and output value o
 
 To transmit values of the analog stick (the only stick available on the Navigation Controller, or the left stick of DualShock 3) we will use two separate wires: one for X coordinate of the stick, the other - for Y coordinate. Arduino Pro Mini is capable of outputting PWM signal only. In order to convert it to analog form, that will be later fed to the analog input pin of receiving Arduino, we will use [Low-pass RC filter](https://en.wikipedia.org/wiki/Low-pass_filter#RC_filter), comprising of single 1MOhm resistor and 100nF capacitor.
 
-Values of the resistor and capacitor were calculated using online [PWM conversion tool](http://sim.okawa-denshi.jp/en/PWMtool.php) given the output frequency of the PWM-enabled pins 5 and 6 at 980Hz for ATMega328 operating at 16MHz. Although Arduino Pro Mini, used in this example, is clocked at 8MHz with PWM pins 5 and 6 at 490MHz, the chosen R and C values appears to be suitable for this case too.
+Values of the resistor and capacitor were calculated using online [PWM conversion tool](http://sim.okawa-denshi.jp/en/PWMtool.php) given the output frequency of the PWM-enabled pins 5 and 6 at 980Hz for ATMega328 operating at 16MHz. Although Arduino Pro Mini, used in this example, is clocked at 8MHz with PWM pins 5 and 6 at 490Hz, the chosen R and C values appears to be suitable for this case too.
 
 ![Low-pass RC filters](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_RC_canvas_1400.png)
 
