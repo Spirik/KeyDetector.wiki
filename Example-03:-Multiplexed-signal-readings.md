@@ -8,6 +8,7 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 * [Demultiplex](#multiplex)
 * [Complete schematic and breadboard](#complete-schematic-and-breadboard)
 * [Run](#run)
+* [Shield (optional)](#shield-(optional))
 
 ## About
 
@@ -118,3 +119,18 @@ Connect GND and power lines as follows. Voltage for Control module is supplied t
 Compile and upload `Example-03-1_Mux.ino` sketch to Arduino Pro Mini, and `Example-03-2_Demux.ino` to Arduino UNO. Leave Arduino UNO (a.k.a. “Main module”) connected to USB of your developer machine, open Serial Monitor and power up PS3 controller. Make sure it successfully connects to Arduino Pro Mini with USB Host Shield (a.k.a. “Control module”). Start pressing the buttons on the PS3 controller and moving the joystick. Name of the button (`UP`, `RIGHT`, `DOWN`, `LEFT`, `O`, `X`) being currently pressed will be printed. Position of the joystick, as it being moved, will be printed as well.
 
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_output-v2_edited_1400.png)
+
+## Shield (optional)
+
+Low-pass filter and DAC both can be made into single shield that can be stacked on top of the Arduino Pro Mini. Here is an example of such shield.
+
+![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_shield_edited_1400.jpg)
+
+It features three Low-pass filters similar to ones described above (with addition of the third filter connected to PWM pin 3) and 3-bit DAC, different from the described one in that it is connected to the output pins (A3, A2, A1) instead of (A0, A1, A0) with A3 being LSB and A1 - MSB.
+
+Fritzing PCB project files:
+
+* [Front side of the shield](/Spirik/KeyDetector/wiki/images/LP-DAC_Shield-PCB_front.fzz)
+* [Bottom side of the shield](/Spirik/KeyDetector/wiki/images/LP-DAC_Shield-PCB_back.fzz)
+
+Note the orientation of the pins and choose export with/without mirroring accordingly, depending on the manufacturing process of your choice.
