@@ -8,7 +8,7 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 * [Demultiplex](#multiplex)
 * [Complete schematic and breadboard](#complete-schematic-and-breadboard)
 * [Run](#run)
-* [Shield (optional)](#shield-(optional))
+* [Shield (optional)](#shield-optional)
 
 ## About
 
@@ -126,7 +126,7 @@ Low-pass filter and DAC both can be made into single shield that can be stacked 
 
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_shield_edited_1400.jpg)
 
-It features three Low-pass filters similar to ones described above (with addition of the third filter connected to PWM pin 3) and 3-bit DAC, different from the described one in that it is connected to the output pins (A3, A2, A1) instead of (A0, A1, A0) with A3 being LSB and A1 - MSB.
+It features three Low-pass filters similar to ones described above (with addition of the third filter connected to PWM pin 3) and 3-bit DAC, different from the described one in that it is connected to the output pins (A3, A2, A1) instead of (A0, A1, A0) with A3 being LSB and A1 - MSB (hence the example sketch should be modified accordingly).
 
 Fritzing PCB project files:
 
