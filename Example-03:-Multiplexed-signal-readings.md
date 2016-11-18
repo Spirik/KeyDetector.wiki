@@ -122,7 +122,7 @@ Compile and upload `Example-03-1_Mux.ino` sketch to Arduino Pro Mini, and `Examp
 
 ## Shield (optional)
 
-Low-pass filter and DAC both can be made into single shield that can be stacked on top of the Arduino Pro Mini. Here is an example of such shield.
+Low-pass filter and DAC both can be made into single shield that can be [stacked](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_shield_stacked_2560.jpg) on top of the Arduino Pro Mini. Here is an example of such shield.
 
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_03_multiplexed_shield_edited_1400.jpg)
 
