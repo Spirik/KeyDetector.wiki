@@ -21,7 +21,7 @@ This example shows how KeyDetector can be used to detect single and continuous p
 
 ## Schematic
 
-Schematic is simple. Each switch is connected to the input pin of Arduino using pulldown resistor. You may wish to implement additional debounce filtering to minify chances of false readings at the moment of button press.
+Schematic is simple. Each switch is connected to the input pin of Arduino using pulldown resistor. You may wish to implement additional debounce filtering to minify chances of false readings at the moment of button press (or try to increase value of the `debounceDelay` parameter during library initialisation).
 
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_02_digital_schem_edited_1400.png)
 
