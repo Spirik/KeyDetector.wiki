@@ -11,7 +11,7 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 
 ## About
 
-This example shows how KeyDetector can be used to detect single and continuous push-button presses. Pressing button once or keeping it in pressed state continuously will print corresponding message.
+This example shows how KeyDetector can be used to detect single, continuous and simultaneous push-button presses. Pressing button once or keeping it in a pressed state continuously will print corresponding message. Pressing another button in combination with the one already in a pressed state will be detected as well (since KeyDetector version 1.2.0).
 
 ## Parts List
 
@@ -21,7 +21,7 @@ This example shows how KeyDetector can be used to detect single and continuous p
 
 ## Schematic
 
-Schematic is simple. Each switch is connected to the input pin of Arduino using pulldown resistor. You may wish to implement additional debounce filtering to minify chances of false readings at the moment of button press (or try to increase value of the `debounceDelay` parameter during library initialisation).
+Schematic is simple. Each switch is connected to the input pin of Arduino using pulldown resistor. You may wish to implement additional debounce filtering to minify chances of false readings at the moment of button press (or try to increase value of the `debounceDelay` parameter during library initialization).
 
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_02_digital_schem_edited_1400.png)
 
@@ -37,6 +37,6 @@ Annotated sketch is supplied with the library and can be found at "examples/Exam
 
 ## Run
 
-After compiling and uploading sketch to Arduino, open Serial Monitor and start pressing the buttons. Message `Button X pressed!` (where `X` is the name of the button, being `A`, `B`, or `C`) will be printed for each button press. If you press and hold the button in a pressed state for some time, after about 1s message `Button X remains pressed` will be printed, and it will be continuously repeated with 0.5s interval while button remains in pressed state.
+After compiling and uploading sketch to Arduino, open Serial Monitor and start pressing the buttons. Message `Button X pressed!` (where `X` is the name of the button, being `A`, `B`, or `C`) will be printed for each button press. If you press and hold the button in a pressed state for some time, after about 1s message `Button X remains pressed` will be printed, and it will be continuously repeated with 0.5s interval while button remains in a pressed state. Pressing another button in combination with the one already in a pressed state will result in a message `Button Y pressed simultaneously with Button X!` (where `X` is the name of the button already in a pressed state, and `Y` - button currently pressed) being printed.
 
-![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_02_digital_output_edited_1400.png)
+![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_02_digital_output_edited_1400_v2.png)
