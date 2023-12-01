@@ -39,4 +39,6 @@ Annotated sketch is supplied with the library and can be found at "examples/Exam
 
 After compiling and uploading sketch to Arduino, open Serial Monitor and start pressing the buttons. Message `Button X pressed!` (where `X` is the name of the button, being `A`, `B`, or `C`) will be printed for each button press. If you press and hold the button in a pressed state for some time, after about 1s message `Button X remains pressed` will be printed, and it will be continuously repeated with 0.5s interval while button remains in a pressed state. Pressing another button in combination with the one already in a pressed state will result in a message `Button Y pressed simultaneously with Button X!` (where `X` is the name of the button already in a pressed state, and `Y` - button currently pressed) being printed.
 
+Simulation of this example is available on [Wokwi](https://wokwi.com/projects/382220996328781825). It is possible to interact with the simulation using keyboard: keys `1`, `2`, `3` are bound to the corresponding buttons on the breadboard (make sure to focus simulation window by clicking on it first).
+
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_02_digital_output_edited_1400_v2.png)

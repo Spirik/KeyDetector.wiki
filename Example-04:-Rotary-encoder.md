@@ -40,4 +40,6 @@ Annotated sketch is supplied with the library and can be found at "examples/Exam
 
 After compiling and uploading sketch to Arduino, open Serial Monitor and start rotating knob of the encoder and pressing its button. Message with direction of rotation will be printed (e.g. `Rotation CW` or `Rotation CCW`) for each step of rotation. Pressing button in combination with rotation will result in a message `Rotation CW with button pressed` (or `Rotation CCW with button pressed`) being printed. Additional messages will appear on release events (i.e. when button being released or on conclusion of each step of rotation).
 
+Simulation of this example is available on [Wokwi](https://wokwi.com/projects/382209986894470145). It is possible to interact with the simulation using keyboard with arrow keys and a spacebar (make sure to focus the encoder by clicking on it first).
+
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_04_encoder_output_edited_1400.png)

@@ -48,4 +48,6 @@ Annotated sketch is supplied with the library and can be found at "examples/Exam
 
 After compiling and uploading sketch to Arduino, open Serial Monitor and start rotating the knob of potentiometer. Current position of the knob and direction of rotation will be printed every time the signal of potentiometer will cross the bound of each segment of the range.
 
+Simulation of this example is available on [Wokwi](https://wokwi.com/projects/382221858378887169). It is possible to interact with the simulation using keyboard with page up, page down and arrow keys (make sure to focus the potentiometer by clicking on it first).
+
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_01_pot_RC_output_edited_1400.png)
