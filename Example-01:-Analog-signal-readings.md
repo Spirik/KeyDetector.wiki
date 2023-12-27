@@ -7,6 +7,7 @@ Additional documentation for an [example](https://github.com/Spirik/KeyDetector/
 * [Schematic](#schematic)
 * [Breadboard](#breadboard)
 * [Sketch](#sketch)
+* [Simulator](#simulator)
 * [Run](#run)
 
 ## About
@@ -44,10 +45,12 @@ Connect middle leg of potentiometer through 10kOhm resistor to analog input `A0`
 
 Annotated sketch is supplied with the library and can be found at "examples/Example-01_Analog/[Example-01_Analog.ino](https://github.com/Spirik/KeyDetector/blob/master/examples/Example-01_Analog/Example-01_Analog.ino)".
 
+## Simulator
+
+Simulation of this example is available on [Wokwi](https://wokwi.com/projects/382221858378887169). It is possible to interact with the simulation using mouse or keyboard with page up, page down and arrow keys (make sure to focus the potentiometer by clicking on it first).
+
 ## Run
 
 After compiling and uploading sketch to Arduino, open Serial Monitor and start rotating the knob of potentiometer. Current position of the knob and direction of rotation will be printed every time the signal of potentiometer will cross the bound of each segment of the range.
-
-Simulation of this example is available on [Wokwi](https://wokwi.com/projects/382221858378887169). It is possible to interact with the simulation using mouse or keyboard with page up, page down and arrow keys (make sure to focus the potentiometer by clicking on it first).
 
 ![](/Spirik/KeyDetector/wiki/images/ex_KeyDetector_01_pot_RC_output_edited_1400.png)
