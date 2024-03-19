@@ -38,7 +38,7 @@ Annotated sketch is supplied with the library and can be found at "examples/Exam
 
 ## Simulator
 
-Simulation of this example is available on [Wokwi](https://wokwi.com/projects/382220996328781825). It is possible to interact with the simulation using mouse or keyboard: keys `1`, `2`, `3` are bound to the corresponding buttons on the breadboard (make sure to focus simulation window by clicking on it first).
+Simulation of this example is available on [Wokwi](https://wokwi.com/projects/392823385193977857). It is possible to interact with the simulation using mouse or keyboard: keys `1`, `2`, `3` are bound to the corresponding buttons on the breadboard (make sure to focus simulation window by clicking on it first).
 
 ## Run
 
